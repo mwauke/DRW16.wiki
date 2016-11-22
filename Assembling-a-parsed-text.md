@@ -6,6 +6,7 @@ In order to create the parsed version of the text, each word had to be replaced 
 
 The end result is not necessarily the prettiest or most condensed script, but a collection of scripts which extracts the necessary text, parses all of the (parseable) words, and then aligns these parsed forms with the corresponding scholia URN.
 
+The scripts used in this process are textExtract.sc (isolates the XML and get just the text out of the scholia), extractMorpheusPoS.sc (returns the surface form, lexical entity identifier, and part of speech in a three-column format), textParseBy10s.sc (feeds words into Morpheus in chunks of 10s for parsing), and assemblingParsedText-1 (creates final version of parsed text).
   
 
 
